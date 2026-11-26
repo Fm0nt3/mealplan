@@ -1,181 +1,146 @@
 {
   "shopping_list_economico": [
     {
+      "item": "Avena (500g)",
+      "packages": 0,
+      "calculation": "Totale ricette 250g, già presente in dispensa (500g) = 0 confezioni"
+    },
+    {
       "item": "Latte intero (1500 ml)",
       "packages": 1,
-      "calculation": "Totale ricette 1050ml, confezione da 1500ml = 1 pacco"
+      "calculation": "Totale ricette 1000ml, confezione da 1500ml = 1 confezione"
     },
     {
       "item": "Banane (1kg)",
       "packages": 1,
-      "calculation": "Totale ricette 700g, confezione da 1000g = 1 pacco"
-    },
-    {
-      "item": "Miele millefiori (500g)",
-      "packages": 1,
-      "calculation": "Totale ricette 70g, confezione da 500g = 1 pacco"
-    },
-    {
-      "item": "Riso Basmati (1kg)",
-      "packages": 1,
-      "calculation": "Totale ricette 320g, confezione da 1000g = 1 pacco"
-    },
-    {
-      "item": "Piselli in scatola (250g)",
-      "packages": 1,
-      "calculation": "Totale ricette 240g, confezione da 250g = 1 pacco"
-    },
-    {
-      "item": "Uova (15 pz)",
-      "packages": 1,
-      "calculation": "Totale ricette 10 uova, confezione da 15 pz = 1 pacco"
-    },
-    {
-      "item": "Patate normali (2,5kg)",
-      "packages": 1,
-      "calculation": "Totale ricette 1500g, confezione da 2500g = 1 pacco"
-    },
-    {
-      "item": "Salsicce di pollo (500g)",
-      "packages": 1,
-      "calculation": "Totale ricette 500g, confezione da 500g = 1 pacco"
-    },
-    {
-      "item": "Pomodori (1kg)",
-      "packages": 1,
-      "calculation": "Totale ricette 750g, confezione da 1000g = 1 pacco"
-    },
-    {
-      "item": "Tonno in scatola (3x80g)",
-      "packages": 1,
-      "calculation": "Totale ricette 80g (1 lattina), confezione da 3x80g = 1 pacco"
-    },
-    {
-      "item": "Mais in scatola (250g)",
-      "packages": 1,
-      "calculation": "Totale ricette 100g, confezione da 250g = 1 pacco"
-    },
-    {
-      "item": "Verza svizzera (1kg)",
-      "packages": 1,
-      "calculation": "Totale ricette 800g, confezione da 1000g = 1 pacco"
+      "calculation": "Totale ricette 700g, confezione da 1kg = 1 confezione"
     },
     {
       "item": "Pane bianco in cassetta (500g)",
       "packages": 1,
-      "calculation": "Totale ricette 160g, confezione da 500g = 1 pacco"
-    },
-    {
-      "item": "Toast americani (500g)",
-      "packages": 1,
-      "calculation": "Totale ricette 100g, confezione da 500g = 1 pacco"
-    },
-    {
-      "item": "Salamino a fette (200g)",
-      "packages": 1,
-      "calculation": "Totale ricette 40g, confezione da 200g = 1 pacco"
-    },
-    {
-      "item": "Mozzarella (150g)",
-      "packages": 1,
-      "calculation": "Totale ricette 75g, confezione da 150g = 1 pacco"
-    }
-  ],
-  "shopping_list_bilanciato": [
-    {
-      "item": "Yogurt Greco (200g)",
-      "packages": 3,
-      "calculation": "Totale ricette 600g, confezioni da 200g = 3 pacchi"
-    },
-    {
-      "item": "Banane (1kg)",
-      "packages": 1,
-      "calculation": "Totale ricette 700g, confezione da 1000g = 1 pacco"
-    },
-    {
-      "item": "Miele millefiori (500g)",
-      "packages": 1,
-      "calculation": "Totale ricette 40g, confezione da 500g = 1 pacco"
-    },
-    {
-      "item": "Latte intero (1500 ml)",
-      "packages": 1,
-      "calculation": "Totale ricette 450ml, confezione da 1500ml = 1 pacco"
-    },
-    {
-      "item": "Riso Basmati (1kg)",
-      "packages": 1,
-      "calculation": "Totale ricette 240g, confezione da 1000g = 1 pacco"
-    },
-    {
-      "item": "Salmone surgelato (500g)",
-      "packages": 2,
-      "calculation": "Totale ricette 620g, confezioni da 500g = 2 pacchi"
-    },
-    {
-      "item": "Zucchine (1kg)",
-      "packages": 1,
-      "calculation": "Totale ricette 750g, confezione da 1000g = 1 pacco"
-    },
-    {
-      "item": "Wraps (6x25cm)",
-      "packages": 1,
-      "calculation": "Totale ricette 2 pz, confezione da 6 pz = 1 pacco"
-    },
-    {
-      "item": "Carne Macinata mista (700g)",
-      "packages": 1,
-      "calculation": "Totale ricette 390g, confezione da 700g = 1 pacco"
-    },
-    {
-      "item": "Peperoni rossi (500g)",
-      "packages": 1,
-      "calculation": "Totale ricette 500g, confezione da 500g = 1 pacco"
-    },
-    {
-      "item": "Rucola (125g)",
-      "packages": 1,
-      "calculation": "Totale ricette 100g, confezione da 125g = 1 pacco"
-    },
-    {
-      "item": "Patate dolci (1kg)",
-      "packages": 1,
-      "calculation": "Totale ricette 700g, confezione da 1000g = 1 pacco"
-    },
-    {
-      "item": "Petto di Pollo (500g)",
-      "packages": 1,
-      "calculation": "Totale ricette 600g, 500g in dispensa, 100g rimanenti = 1 pacco"
-    },
-    {
-      "item": "Pomodori (1kg)",
-      "packages": 1,
-      "calculation": "Totale ricette 450g, confezione da 1000g = 1 pacco"
-    },
-    {
-      "item": "Ricotta (250g)",
-      "packages": 1,
-      "calculation": "Totale ricette 120g, confezione da 250g = 1 pacco"
+      "calculation": "Totale ricette 300g, confezione da 500g = 1 confezione"
     },
     {
       "item": "Uova (15 pz)",
       "packages": 1,
-      "calculation": "Totale ricette 4 uova, confezione da 15 pz = 1 pacco"
+      "calculation": "Totale ricette 12 uova, confezione da 15 pz = 1 confezione"
     },
     {
-      "item": "Funghi champignons in scatola (250g)",
+      "item": "Riso Basmati (1kg)",
       "packages": 1,
-      "calculation": "Totale ricette 200g, confezione da 250g = 1 pacco"
+      "calculation": "Totale ricette 700g, confezione da 1kg = 1 confezione"
     },
     {
-      "item": "Mozzarella (150g)",
+      "item": "Patate normali (2,5kg)",
       "packages": 1,
-      "calculation": "Totale ricette 100g, confezione da 150g = 1 pacco"
+      "calculation": "Totale ricette 1500g, confezione da 2.5kg = 1 confezione"
+    },
+    {
+      "item": "Verza svizzera (1kg)",
+      "packages": 1,
+      "calculation": "Totale ricette 800g, confezione da 1kg = 1 confezione"
+    },
+    {
+      "item": "Piselli in scatola (250g)",
+      "packages": 2,
+      "calculation": "Totale ricette 400g, confezioni da 250g = 2 confezioni"
+    },
+    {
+      "item": "Carne Macinata mista (700g)",
+      "packages": 1,
+      "calculation": "Totale ricette 500g, confezione da 700g = 1 confezione"
+    },
+    {
+      "item": "Tonno in scatola (3x80g)",
+      "packages": 1,
+      "calculation": "Totale ricette 240g (3 scatolette), confezione da 3x80g = 1 confezione"
+    },
+    {
+      "item": "Pomodori (1kg)",
+      "packages": 1,
+      "calculation": "Totale ricette 600g, confezione da 1kg = 1 confezione"
+    }
+  ],
+  "shopping_list_bilanciato": [
+    {
+      "item": "Petto di Pollo (500g)",
+      "packages": 0,
+      "calculation": "Totale ricette 500g, già presente in dispensa (500g) = 0 confezioni"
+    },
+    {
+      "item": "Avena (500g)",
+      "packages": 0,
+      "calculation": "Totale ricette 200g, già presente in dispensa (500g) = 0 confezioni"
+    },
+    {
+      "item": "Yogurt Greco (200g)",
+      "packages": 3,
+      "calculation": "Totale ricette 600g, confezioni da 200g = 3 confezioni"
+    },
+    {
+      "item": "Salmone surgelato (500g)",
+      "packages": 1,
+      "calculation": "Totale ricette 400g, confezione da 500g = 1 confezione"
+    },
+    {
+      "item": "Banane (1kg)",
+      "packages": 1,
+      "calculation": "Totale ricette 600g, confezione da 1kg = 1 confezione"
+    },
+    {
+      "item": "Miele millefiori (500g)",
+      "packages": 1,
+      "calculation": "Totale ricette 100g, confezione da 500g = 1 confezione"
+    },
+    {
+      "item": "Uova (15 pz)",
+      "packages": 1,
+      "calculation": "Totale ricette 10 uova, confezione da 15 pz = 1 confezione"
+    },
+    {
+      "item": "Toast americani (500g)",
+      "packages": 1,
+      "calculation": "Totale ricette 250g, confezione da 500g = 1 confezione"
+    },
+    {
+      "item": "Zucchine (1kg)",
+      "packages": 1,
+      "calculation": "Totale ricette 800g, confezione da 1kg = 1 confezione"
+    },
+    {
+      "item": "Patate dolci (1kg)",
+      "packages": 1,
+      "calculation": "Totale ricette 800g, confezione da 1kg = 1 confezione"
+    },
+    {
+      "item": "Peperoni rossi (500g)",
+      "packages": 1,
+      "calculation": "Totale ricette 400g, confezione da 500g = 1 confezione"
+    },
+    {
+      "item": "Rucola (125g)",
+      "packages": 1,
+      "calculation": "Totale ricette 100g, confezione da 125g = 1 confezione"
     },
     {
       "item": "Formaggio fresco spalmabile (250g)",
       "packages": 1,
-      "calculation": "Totale ricette 50g, confezione da 250g = 1 pacco"
+      "calculation": "Totale ricette 200g, confezione da 250g = 1 confezione"
+    },
+    {
+      "item": "Riso Basmati (1kg)",
+      "packages": 1,
+      "calculation": "Totale ricette 600g, confezione da 1kg = 1 confezione"
+    },
+    {
+      "item": "Tonno in scatola (3x80g)",
+      "packages": 1,
+      "calculation": "Totale ricette 240g (3 scatolette), confezione da 3x80g = 1 confezione"
+    },
+    {
+      "item": "Mozzarella (150g)",
+      "packages": 1,
+      "calculation": "Totale ricette 150g, confezione da 150g = 1 confezione"
     }
   ],
   "economico": [
@@ -184,24 +149,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Porridge Avena e Banana",
-          "qty": "Avena 50g, Latte intero 150ml, Banane 100g, Miele millefiori 10g",
-          "steps": "Cuoci l'avena nel latte per 5 minuti, guarnisci con banane a fette e miele.",
-          "link": "https://www.google.com/search?q=porridge+avena+banana"
+          "name": "Porridge economico Banana e Latte",
+          "qty": "Avena 50g, Latte intero 200ml, Banane 100g",
+          "steps": "Cuocere l'avena nel latte caldo per 5 minuti mescolando. Servire con banana a fette.",
+          "link": "https://www.google.com/search?q=porridge+avena+latte+banana"
         },
         {
           "type": "Pranzo",
-          "name": "Riso Basmati con Piselli e Uova",
-          "qty": "Riso Basmati 80g, Piselli in scatola 80g, Uova 2 pz",
-          "steps": "Lessa il riso. In una padella salta i piselli e unisci le uova strapazzate, poi unisci il riso.",
-          "link": "https://www.google.com/search?q=riso+piselli+uova+strapazzate"
+          "name": "Riso Basmati con Piselli e Uova Strapazzate",
+          "qty": "Riso Basmati 100g, Piselli in scatola 100g, Uova 2 pz",
+          "steps": "Lessare il riso. In una padella scaldate i piselli e aggiungete le uova strapazzandole. Unire il riso.",
+          "link": "https://www.google.com/search?q=riso+basmati+piselli+uova"
         },
         {
           "type": "Cena",
-          "name": "Petto di Pollo e Verza in Padella",
-          "qty": "Petto di Pollo 150g, Verza svizzera 200g",
-          "steps": "Taglia la verza a striscioline e cuocila in padella. Cuoci il petto di pollo alla piastra e servi insieme.",
-          "link": "https://www.google.com/search?q=pollo+piastra+verza"
+          "name": "Patate al vapore e Uova sode con Verza",
+          "qty": "Patate normali 300g, Uova 2 pz, Verza svizzera 150g",
+          "steps": "Bollire le patate e le uova. Stufare la verza tagliata a listarelle in padella con poca acqua.",
+          "link": "https://www.google.com/search?q=patate+uova+sode+verza"
         }
       ]
     },
@@ -210,24 +175,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Porridge Avena e Banana",
-          "qty": "Avena 50g, Latte intero 150ml, Banane 100g, Miele millefiori 10g",
-          "steps": "Cuoci l'avena nel latte, servi con banana e un filo di miele.",
-          "link": "https://www.google.com/search?q=porridge+avena+banana"
+          "name": "Pane e Banana con Latte",
+          "qty": "Pane bianco in cassetta 50g, Banane 100g, Latte intero 150ml",
+          "steps": "Tostare le fette di pane e accompagnarle con la banana fresca e un bicchiere di latte.",
+          "link": "https://www.google.com/search?q=pane+tostato+banana+latte"
         },
         {
           "type": "Pranzo",
-          "name": "Riso Basmati con Piselli e Uova",
-          "qty": "Riso Basmati 80g, Piselli in scatola 80g, Uova 2 pz",
-          "steps": "Cuoci il riso basmati e uniscilo in padella con uova strapazzate e piselli.",
-          "link": "https://www.google.com/search?q=riso+piselli+uova+strapazzate"
+          "name": "Riso con Carne Macinata e Pomodori",
+          "qty": "Riso Basmati 100g, Carne Macinata mista 150g, Pomodori 150g",
+          "steps": "Cuocere la carne macinata in padella con i pomodori a cubetti. Mescolare al riso basmati bollito.",
+          "link": "https://www.google.com/search?q=riso+carne+macinata+pomodoro"
         },
         {
           "type": "Cena",
-          "name": "Petto di Pollo e Verza in Padella",
-          "qty": "Petto di Pollo 150g, Verza svizzera 200g",
-          "steps": "Stufa la verza in padella con un filo d'acqua e griglia il petto di pollo.",
-          "link": "https://www.google.com/search?q=pollo+piastra+verza"
+          "name": "Zuppa ripassata di Verza e Patate",
+          "qty": "Verza svizzera 200g, Patate normali 250g, Pane bianco in cassetta 50g",
+          "steps": "Lessare patate e verza insieme in acqua salata fino a renderle morbide. Servire con crostini di pane.",
+          "link": "https://www.google.com/search?q=zuppa+verza+e+patate"
         }
       ]
     },
@@ -236,24 +201,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Porridge Avena e Banana",
-          "qty": "Avena 50g, Latte intero 150ml, Banane 100g, Miele millefiori 10g",
-          "steps": "Scalda latte e avena fino a densità desiderata, aggiungi banana e miele.",
-          "link": "https://www.google.com/search?q=porridge+avena+banana"
+          "name": "Porridge con Avena e Latte",
+          "qty": "Avena 50g, Latte intero 200ml, Banane 100g",
+          "steps": "Scaldare l'avena con il latte per 5 minuti fino a consistenza cremosa, aggiungere la banana tagliata.",
+          "link": "https://www.google.com/search?q=porridge+avena+latte"
         },
         {
           "type": "Pranzo",
-          "name": "Riso Basmati con Piselli e Uova",
-          "qty": "Riso Basmati 80g, Piselli in scatola 80g, Uova 2 pz",
-          "steps": "Salta il riso bollito insieme ai piselli e alle uova.",
-          "link": "https://www.google.com/search?q=riso+piselli+uova+strapazzate"
+          "name": "Insalata di Riso, Tonno e Piselli",
+          "qty": "Riso Basmati 100g, Tonno in scatola 80g, Piselli in scatola 100g, Pomodori 100g",
+          "steps": "Lessare e raffreddare il riso. Unire il tonno sgocciolato, i piselli e i pomodori a pezzi.",
+          "link": "https://www.google.com/search?q=insalata+di+riso+tonno+piselli"
         },
         {
           "type": "Cena",
-          "name": "Frittata di Verza e Pane Cassetta",
-          "qty": "Uova 2 pz, Verza svizzera 200g, Pane bianco in cassetta 80g",
-          "steps": "Stufa la verza, unisci le uova sbattute e cuoci la frittata. Accompagna con pane in cassetta.",
-          "link": "https://www.google.com/search?q=frittata+verza"
+          "name": "Frittata alla Verza con Patate",
+          "qty": "Uova 2 pz, Verza svizzera 150g, Patate normali 200g",
+          "steps": "Precuocere patate e verza a dadini, unirle alle uova sbattute e cuocere la frittata in padella.",
+          "link": "https://www.google.com/search?q=frittata+verza+patate"
         }
       ]
     },
@@ -262,24 +227,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Porridge Avena e Banana",
-          "qty": "Avena 50g, Latte intero 150ml, Banane 100g, Miele millefiori 10g",
-          "steps": "Cuoci l'avena nel latte caldo, completa con fette di banana e miele.",
-          "link": "https://www.google.com/search?q=porridge+avena+banana"
+          "name": "Toast con Latte caldo",
+          "qty": "Pane bianco in cassetta 50g, Latte intero 150ml",
+          "steps": "Tostare il pane e consumarlo insieme al latte caldo.",
+          "link": "https://www.google.com/search?q=toast+latte+caldo"
         },
         {
           "type": "Pranzo",
-          "name": "Patate Lesse con Salsiccia di Pollo e Pomodori",
-          "qty": "Patate normali 300g, Salsicce di pollo 100g, Pomodori 150g",
-          "steps": "Lessa le patate. Roasola la salsiccia in padella e servi con patate e pomodori a fette.",
-          "link": "https://www.google.com/search?q=patate+lesse+salsiccia+pollo"
+          "name": "Polpette di Carne Macinata con Patate",
+          "qty": "Carne Macinata mista 200g, Patate normali 250g, Pomodori 100g",
+          "steps": "Formare delle polpette con la carne macinata e cuocerle in padella con il pomodoro. Servire con patate bollite.",
+          "link": "https://www.google.com/search?q=polpette+carne+pomodoro+patate"
         },
         {
           "type": "Cena",
-          "name": "Frittata di Verza e Pane Cassetta",
-          "qty": "Uova 2 pz, Verza svizzera 200g, Pane bianco in cassetta 80g",
-          "steps": "Cuoci la verza, versa le uova sbattute per fare la frittata e servi con il pane.",
-          "link": "https://www.google.com/search?q=frittata+verza"
+          "name": "Riso e Piselli alla Casereccia",
+          "qty": "Riso Basmati 100g, Piselli in scatola 100g, Verza svizzera 100g",
+          "steps": "Cuocere il riso insieme ai piselli e alla verza per un piatto unico caldo e saziante.",
+          "link": "https://www.google.com/search?q=risi+e+bisi"
         }
       ]
     },
@@ -288,24 +253,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Porridge Avena e Banana",
-          "qty": "Avena 50g, Latte intero 150ml, Banane 100g, Miele millefiori 10g",
-          "steps": "Prepara il porridge mescolando avena e latte caldo, poi aggiungi banana e miele.",
-          "link": "https://www.google.com/search?q=porridge+avena+banana"
+          "name": "Porridge all'Avena e Banana",
+          "qty": "Avena 50g, Latte intero 200ml, Banane 100g",
+          "steps": "Cuocere l'avena nel latte fino al bollore, servire guarnendo con fettine di banana.",
+          "link": "https://www.google.com/search?q=porridge+avena+latte"
         },
         {
           "type": "Pranzo",
-          "name": "Patate Lesse con Salsiccia di Pollo e Pomodori",
-          "qty": "Patate normali 300g, Salsicce di pollo 100g, Pomodori 150g",
-          "steps": "Bolla le patate, griglia la salsiccia e accompagna con pomodori freschi.",
-          "link": "https://www.google.com/search?q=patate+lesse+salsiccia+pollo"
+          "name": "Insalata di Tonno, Pomodori e Pane",
+          "qty": "Tonno in scatola 80g, Pomodori 150g, Pane bianco in cassetta 50g",
+          "steps": "Tagliare i pomodori, unire il tonno sgocciolato e servire con il pane tostato a cubetti.",
+          "link": "https://www.google.com/search?q=insalata+tonno+pomodori+pane"
         },
         {
           "type": "Cena",
-          "name": "Salsicce di Pollo al Forno con Patate",
-          "qty": "Salsicce di pollo 100g, Patate normali 300g, Pomodori 150g",
-          "steps": "Taglia le patate a cubetti e infornale con le salsicce a 200°C per 30 min. Servi con pomodori.",
-          "link": "https://www.google.com/search?q=salsicce+patate+forno"
+          "name": "Uova al Tegamino con Purè di Patate veloce",
+          "qty": "Uova 2 pz, Patate normali 250g, Latte intero 50ml",
+          "steps": "Schiacciare le patate lesse con un po' di latte per fare un purè sobrio. Cuocere le uova al tegamino.",
+          "link": "https://www.google.com/search?q=uova+al+tegamino+pure+patate"
         }
       ]
     },
@@ -314,24 +279,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Porridge Avena e Banana",
-          "qty": "Avena 50g, Latte intero 150ml, Banane 100g, Miele millefiori 10g",
-          "steps": "Mescola avena e latte sul fuoco per 5 minuti, guarnisci con banana e miele.",
-          "link": "https://www.google.com/search?q=porridge+avena+banana"
+          "name": "Pane, Banana e Latte",
+          "qty": "Pane bianco in cassetta 50g, Banane 150g, Latte intero 150ml",
+          "steps": "Tostare il pane e consumare con banana e un bicchiere di latte.",
+          "link": "https://www.google.com/search?q=pane+banana+latte"
         },
         {
           "type": "Pranzo",
-          "name": "Patate Lesse con Salsiccia di Pollo e Pomodori",
-          "qty": "Patate normali 300g, Salsicce di pollo 100g, Pomodori 150g",
-          "steps": "Lessa le patate a tocchetti, rosola la salsiccia di pollo e servi con pomodoro.",
-          "link": "https://www.google.com/search?q=patate+lesse+salsiccia+pollo"
+          "name": "Riso alla Bolognese veloce di Macinata",
+          "qty": "Riso Basmati 100g, Carne Macinata mista 150g, Pomodori 100g",
+          "steps": "Rosolare la carne macinata con i pomodori a pezzetti per creare un sugo e saltare il riso basmati.",
+          "link": "https://www.google.com/search?q=riso+con+carne+macinata"
         },
         {
           "type": "Cena",
-          "name": "Salsicce di Pollo al Forno con Patate",
-          "qty": "Salsicce di pollo 100g, Patate normali 300g, Pomodori 150g",
-          "steps": "Cuoci al forno patate e salsicce finché dorate, servi con pomodori a insalata.",
-          "link": "https://www.google.com/search?q=salsicce+patate+forno"
+          "name": "Frittata al Tonno e Verza Stufata",
+          "qty": "Uova 2 pz, Tonno in scatola 80g, Verza svizzera 200g",
+          "steps": "Sbattete le uova con il tonno e cuocete in padella. Accompagnate con la verza stufata.",
+          "link": "https://www.google.com/search?q=frittata+tonno+verza"
         }
       ]
     },
@@ -340,24 +305,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Porridge Avena e Banana",
-          "qty": "Avena 50g, Latte intero 150ml, Banane 100g, Miele millefiori 10g",
-          "steps": "Prepara il porridge d'avena con latte, addolcisci con miele e metti le fette di banana.",
-          "link": "https://www.google.com/search?q=porridge+avena+banana"
+          "name": "Porridge all'Avena",
+          "qty": "Avena 50g, Latte intero 150ml, Banane 150g",
+          "steps": "Bollire l'avena nel latte e completare con le banane a rondelle.",
+          "link": "https://www.google.com/search?q=porridge+avena"
         },
         {
           "type": "Pranzo",
-          "name": "Insalata fredda di Riso, Tonno e Mais",
-          "qty": "Riso Basmati 80g, Tonno in scatola 80g, Mais in scatola 100g",
-          "steps": "Lessa il riso, lascialo raffreddare e mescolalo con il tonno sgocciolato e il mais.",
-          "link": "https://www.google.com/search?q=insalata+riso+tonno+mais"
+          "name": "Patate al Forno con Uova Sode e Piselli",
+          "qty": "Patate normali 250g, Uova 2 pz, Piselli in scatola 100g",
+          "steps": "Cuocere le patate a spicchi in forno o padella. Servire con uova sode e piselli scaldate.",
+          "link": "https://www.google.com/search?q=patate+uova+piselli"
         },
         {
           "type": "Cena",
-          "name": "Toast con Salamino e Mozzarella",
-          "qty": "Toast americani 100g, Salamino a fette 40g, Mozzarella 75g",
-          "steps": "Farcisci i toast con salamino e mozzarella, tostali in padella o tostapane finché il formaggio si scioglie.",
-          "link": "https://www.google.com/search?q=toast+salamino+mozzarella"
+          "name": "Riso con Verza e Pomodori",
+          "qty": "Riso Basmati 100g, Verza svizzera 00g, Pomodori 100g",
+          "steps": "Stufare la verza con i pomodori e unire il riso basmati cotto a parte.",
+          "link": "https://www.google.com/search?q=riso+verza+pomodoro"
         }
       ]
     }
@@ -368,24 +333,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Yogurt Greco con Banana e Miele",
-          "qty": "Yogurt Greco 150g, Banane 100g, Miele millefiori 10g",
-          "steps": "Versa lo yogurt greco in una ciotola, aggiungi banana a rondelle e un filo di miele.",
-          "link": "https://www.google.com/search?q=yogurt+greco+banana+miele"
+          "name": "Yogurt Greco con Avena, Miele e Banana",
+          "qty": "Yogurt Greco 100g, Avena 30g, Miele millefiori 15g, Banane 100g",
+          "steps": "Mescolare lo yogurt greco con i fiocchi d'avena, il miele e la banana affettata.",
+          "link": "https://www.google.com/search?q=yogurt+greco+avena+miele+banana"
         },
         {
           "type": "Pranzo",
-          "name": "Riso Basmati con Salmone e Zucchine",
-          "qty": "Riso Basmati 80g, Salmone surgelato 120g, Zucchine 150g",
-          "steps": "Lessa il riso. Salta in padella le zucchine a cubetti e il salmone a pezzetti, poi unisci il riso.",
-          "link": "https://www.google.com/search?q=riso+salmone+zucchine"
+          "name": "Petto di Pollo grigliato con Riso e Zucchine",
+          "qty": "Petto di Pollo 150g, Riso Basmati 80g, Zucchine 150g",
+          "steps": "Cuocere il riso basmati. Grigliare il petto di pollo e le zucchine a fette in padella.",
+          "link": "https://www.google.com/search?q=petto+di+pollo+riso+zucchine"
         },
         {
           "type": "Cena",
-          "name": "Petto di Pollo con Zucchine e Ricotta",
-          "qty": "Petto di Pollo 150g, Zucchine 150g, Ricotta 60g",
-          "steps": "Griglia il pollo e le zucchine a fette. Servi affiancando la ricotta fresca.",
-          "link": "https://www.google.com/search?q=pollo+zucchine+ricotta"
+          "name": "Salmone al Forno con Patate Dolci",
+          "qty": "Salmone surgelato 150g, Patate dolci 200g, Rucola 30g",
+          "steps": "Scongelare il salmone e cuocerlo in forno con le patate dolci a cubetti. Servire su letto di rucola.",
+          "link": "https://www.google.com/search?q=salmone+patate+dolci+forno"
         }
       ]
     },
@@ -394,24 +359,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Yogurt Greco con Banana e Miele",
-          "qty": "Yogurt Greco 150g, Banane 100g, Miele millefiori 10g",
-          "steps": "Unisci lo yogurt alla banana tagliata e decora con il miele.",
-          "link": "https://www.google.com/search?q=yogurt+greco+banana+miele"
+          "name": "Toast Americani con Uova e Formaggio Spalmabile",
+          "qty": "Toast americani 50g, Uova 2 pz, Formaggio fresco spalmabile 30g",
+          "steps": "Tostare il pane, spalmare il formaggio fresco e adagiarvi sopra le uova strapazzate o al tegamino.",
+          "link": "https://www.google.com/search?q=toast+uova+formaggio+spalmabile"
         },
         {
           "type": "Pranzo",
-          "name": "Riso Basmati con Salmone e Zucchine",
-          "qty": "Riso Basmati 80g, Salmone surgelato 120g, Zucchine 150g",
-          "steps": "Cuoci riso e salmone in padella con zucchine grattugiate o a dadini.",
-          "link": "https://www.google.com/search?q=riso+salmone+zucchine"
+          "name": "Insalata di Riso, Tonno e Peperoni Rossi",
+          "qty": "Riso Basmati 80g, Tonno in scatola 80g, Peperoni rossi 100g, Rucola 20g",
+          "steps": "Lessare il riso. Unire il tonno sgocciolato, i peperoni tagliati a dadini e la rucola fresca.",
+          "link": "https://www.google.com/search?q=insalata+riso+tonno+peperoni"
         },
         {
           "type": "Cena",
-          "name": "Petto di Pollo con Zucchine e Ricotta",
-          "qty": "Petto di Pollo 150g, Zucchine 150g, Ricotta 60g",
-          "steps": "Cuoci il petto di pollo alla piastra, salta le zucchine e accompagna con ricotta.",
-          "link": "https://www.google.com/search?q=pollo+zucchine+ricotta"
+          "name": "Petto di Pollo con Peperoni spadellati",
+          "qty": "Petto di Pollo 150g, Peperoni rossi 150g, Patate dolci 150g",
+          "steps": "Tagliare il pollo a bocconcini e rosolarlo in padella con i peperoni. Servire con patate dolci al vapore.",
+          "link": "https://www.google.com/search?q=bocconcini+pollo+peperoni"
         }
       ]
     },
@@ -421,23 +386,23 @@
         {
           "type": "Colazione",
           "name": "Yogurt Greco con Banana e Miele",
-          "qty": "Yogurt Greco 150g, Banane 100g, Miele millefiori 10g",
-          "steps": "Mescola lo yogurt con banana e miele per una colazione proteica e rapida.",
-          "link": "https://www.google.com/search?q=yogurt+greco+banana+miele"
+          "qty": "Yogurt Greco 100g, Banane 100g, Miele millefiori 15g, Avena 30g",
+          "steps": "Unire lo yogurt greco all'avena, aggiungere miele e fettine di banana.",
+          "link": "https://www.google.com/search?q=bowl+yogurt+greco+banana"
         },
         {
           "type": "Pranzo",
-          "name": "Riso Basmati con Salmone e Zucchine",
-          "qty": "Riso Basmati 80g, Salmone surgelato 120g, Zucchine 150g",
-          "steps": "Salta il riso bollito con salmone e zucchine trifolate.",
-          "link": "https://www.google.com/search?q=riso+salmone+zucchine"
+          "name": "Salmone al Vapore con Patate Dolci e Zucchine",
+          "qty": "Salmone surgelato 125g, Patate dolci 200g, Zucchine 150g",
+          "steps": "Cuocere al vapore il salmone insieme alle patate dolci ed alle zucchine a fette.",
+          "link": "https://www.google.com/search?q=salmone+vapore+patate+dolci"
         },
         {
           "type": "Cena",
-          "name": "Omelette ai Funghi, Rucola e Mozzarella",
-          "qty": "Uova 2 pz, Funghi champignons in scatola 100g, Rucola 30g, Mozzarella 50g",
-          "steps": "Sbatti le uova e cuoci l'omelette farcendola con funghi, mozzarella e rucola fresca.",
-          "link": "https://www.google.com/search?q=omelette+funghi+mozzarella"
+          "name": "Omelette al Formaggio fresco con Rucola",
+          "qty": "Uova 2 pz, Formaggio fresco spalmabile 40g, Rucola 30g, Toast americani 50g",
+          "steps": "Sbattere le uova, cuocere l'omelette e farcirla con il formaggio spalmabile e la rucola. Accompagnare con toast.",
+          "link": "https://www.google.com/search?q=omelette+formaggio+spalmabile+rucola"
         }
       ]
     },
@@ -446,24 +411,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Yogurt Greco con Banana e Miele",
-          "qty": "Yogurt Greco 150g, Banane 100g, Miele millefiori 10g",
-          "steps": "Ciotola di yogurt greco topped con fette di banana fresca e miele.",
-          "link": "https://www.google.com/search?q=yogurt+greco+banana+miele"
+          "name": "Toast dolce con Formaggio Spalmabile e Miele",
+          "qty": "Toast americani 50g, Formaggio fresco spalmabile 30g, Miele millefiori 15g, Banane 100g",
+          "steps": "Tostare il pane, spalmare il formaggio fresco, aggiungere fette di banana e un filo di miele.",
+          "link": "https://www.google.com/search?q=toast+formaggio+miele+banana"
         },
         {
           "type": "Pranzo",
-          "name": "Wrap con Carne Macinata, Peperoni e Rucola",
-          "qty": "Wraps 1 pz, Carne Macinata mista 120g, Peperoni rossi 100g, Rucola 20g",
-          "steps": "Rosola la carne con i peperoni a striscioline. Scalda il wrap, farcisci con la carne e rucola e arrotola.",
-          "link": "https://www.google.com/search?q=wrap+carne+macinata+peperoni"
+          "name": "Petto di Pollo alla Piastra con Zucchine e Riso",
+          "qty": "Petto di Pollo 120g, Zucchine 200g, Riso Basmati 80g",
+          "steps": "Grigliare il pollo con zucchine a nastro. Servire insieme al riso basmati caldo.",
+          "link": "https://www.google.com/search?q=petto+di+pollo+zucchine+riso"
         },
         {
           "type": "Cena",
-          "name": "Omelette ai Funghi, Rucola e Mozzarella",
-          "qty": "Uova 2 pz, Funghi champignons in scatola 100g, Rucola 30g, Mozzarella 50g",
-          "steps": "Prepara la frittatina/omelette inserendo funghi scolati, fette di mozzarella e rucola.",
-          "link": "https://www.google.com/search?q=omelette+funghi+mozzarella"
+          "name": "Caprese al Piatto con Mozzarella e Toast",
+          "qty": "Mozzarella 150g, Toast americani 50g, Rucola 20g",
+          "steps": "Servire la mozzarella fresca a fette accompagnata da rucola fresca e fette di toast croccanti.",
+          "link": "https://www.google.com/search?q=mozzarella+e+rucola"
         }
       ]
     },
@@ -472,24 +437,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Porridge d'Avena con Banana",
-          "qty": "Avena 50g, Latte intero 150ml, Banane 100g",
-          "steps": "Cuoci l'avena nel latte e aggiungi la banana tagliata a pezzetti.",
-          "link": "https://www.google.com/search?q=porridge+avena+latte+banana"
+          "name": "Porridge al Miele e Banana",
+          "qty": "Avena 40g, Yogurt Greco 100g, Miele millefiori 15g, Banane 100g",
+          "steps": "Preparare la base con avena e acqua/latte caldo, poi incorporare lo yogurt greco, il miele e la banana.",
+          "link": "https://www.google.com/search?q=porridge+yogurt+greco+miele"
         },
         {
           "type": "Pranzo",
-          "name": "Wrap con Carne Macinata, Peperoni e Rucola",
-          "qty": "Wraps 1 pz, Carne Macinata mista 120g, Peperoni rossi 100g, Rucola 20g",
-          "steps": "Cuoci la carne macinata con i peperoni rossi, farcisci la piadina wrap con rucola fresca.",
-          "link": "https://www.google.com/search?q=wrap+carne+macinata+peperoni"
+          "name": "Riso Basmati con Tonno, Zucchine e Formaggio Spalmabile",
+          "qty": "Riso Basmati 80g, Tonno in scatola 80g, Zucchine 150g, Formaggio fresco spalmabile 30g",
+          "steps": "Saltare le zucchine in padella, aggiungere il tonno ed il formaggio per mantecare il riso basmati bollito.",
+          "link": "https://www.google.com/search?q=riso+tonno+zucchine+formaggio"
         },
         {
           "type": "Cena",
-          "name": "Salmone al Forno con Patate Dolci e Peperoni",
-          "qty": "Salmone surgelato 130g, Patate dolci 150g, Peperoni rossi 150g",
-          "steps": "Disponi su una teglia il salmone, le patate dolci a cubetti e i peperoni. Inforna a 190°C per 25 min.",
-          "link": "https://www.google.com/search?q=salmone+patate+dolci+peperoni+forno"
+          "name": "Salmone alla Piastra con Peperoni Rossi",
+          "qty": "Salmone surgelato 125g, Peperoni rossi 150g, Patate dolci 150g",
+          "steps": "Rosolare il salmone in padella antiaderente. Servire con peperoni e patate dolci grigliati.",
+          "link": "https://www.google.com/search?q=salmone+piastra+peperoni"
         }
       ]
     },
@@ -498,24 +463,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Porridge d'Avena con Banana",
-          "qty": "Avena 50g, Latte intero 150ml, Banane 100g",
-          "steps": "Scalda avena e latte in un pentolino per qualche minuto e unisci la banana.",
-          "link": "https://www.google.com/search?q=porridge+avena+latte+banana"
+          "name": "Uova strapazzate su Toast",
+          "qty": "Toast americani 50g, Uova 2 pz, Banane 100g",
+          "steps": "Strapazzare le uova e adagiarle sulle fette di toast tostati. Mangiare la banana a fine pasto.",
+          "link": "https://www.google.com/search?q=uova+strapazzate+toast"
         },
         {
           "type": "Pranzo",
-          "name": "Petto di Pollo con Patate Dolci e Pomodori",
-          "qty": "Petto di Pollo 150g, Patate dolci 200g, Pomodori 150g",
-          "steps": "Cuoci le patate dolci al forno o al vapore, griglia il pollo e servi con insalata di pomodori.",
-          "link": "https://www.google.com/search?q=pollo+patate+dolci+pomodori"
+          "name": "Straccetti di Pollo con Peperoni e Riso",
+          "qty": "Petto di Pollo 80g, Peperoni rossi 150g, Riso Basmati 80g",
+          "steps": "Saltare gli straccetti di pollo con i peperoni rossi a listarelle e accompagnare con riso basmati.",
+          "link": "https://www.google.com/search?q=pollo+peperoni+riso"
         },
         {
           "type": "Cena",
-          "name": "Salmone al Forno con Patate Dolci e Peperoni",
-          "qty": "Salmone surgelato 130g, Patate dolci 150g, Peperoni rossi 150g",
-          "steps": "Inforna il trancio di salmone assieme a peperoni e patate dolci fino a doratura.",
-          "link": "https://www.google.com/search?q=salmone+patate+dolci+peperoni+forno"
+          "name": "Insalata Ricca di Tonno, Uova Sode e Rucola",
+          "qty": "Tonno in scatola 80g, Uova 2 pz, Rucola 30g, Patate dolci 150g",
+          "steps": "Lessare uova e patate dolci. Creare un'insalata con rucola, tonno, patate a cubetti e uova a spicchi.",
+          "link": "https://www.google.com/search?q=insalata+tonno+uova+sode+rucola"
         }
       ]
     },
@@ -524,24 +489,24 @@
       "meals": [
         {
           "type": "Colazione",
-          "name": "Porridge d'Avena con Banana",
-          "qty": "Avena 50g, Latte intero 150ml, Banane 100g",
-          "steps": "Prepara l'avena cotta nel latte e completa con la banana a fette.",
-          "link": "https://www.google.com/search?q=porridge+avena+latte+banana"
+          "name": "Yogurt Greco Proteico con Avena e Miele",
+          "qty": "Yogurt Greco 200g, Avena 50g, Miele millefiori 25g, Banane 100g",
+          "steps": "Unire lo yogurt greco all'avena, dolcificare con miele e guarnire con banana affettata.",
+          "link": "https://www.google.com/search?q=yogurt+greco+avena+miele"
         },
         {
           "type": "Pranzo",
-          "name": "Petto di Pollo con Patate Dolci e Pomodori",
-          "qty": "Petto di Pollo 150g, Patate dolci 200g, Pomodori 150g",
-          "steps": "Prepara le patate dolci al forno, griglia il petto di pollo e unisci i pomodori freschi.",
-          "link": "https://www.google.com/search?q=pollo+patate+dolci+pomodori"
+          "name": "Trancio di Salmone con Riso Basmati e Zucchine",
+          "qty": "Salmone surgelato 125g, Riso Basmati 80g, Zucchine 150g",
+          "steps": "Cuocere il salmone in padella antiaderente, servire con riso basmati e zucchine trifolate.",
+          "link": "https://www.google.com/search?q=salmone+riso+basmati+zucchine"
         },
         {
           "type": "Cena",
-          "name": "Carne Macinata in Padella con Pomodori e Formaggio Spalmabile",
-          "qty": "Carne Macinata mista 150g, Pomodori 150g, Formaggio fresco spalmabile 50g",
-          "steps": "Rosola la carne macinata con i pomodori a dadini e a fine cottura manteca con il formaggio spalmabile.",
-          "link": "https://www.google.com/search?q=carne+macinata+pomodoro+formaggio"
+          "name": "Uova al Tegamino con Patate Dolci e Formaggio Spalmabile",
+          "qty": "Uova 2 pz, Patate dolci 150g, Formaggio fresco spalmabile 70g",
+          "steps": "Cuocere le patate dolci al forno o in padella. Cuocere le uova e servire con il formaggio fresco spalmabile.",
+          "link": "https://www.google.com/search?q=uova+patate+dolci"
         }
       ]
     }
